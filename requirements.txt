@@ -1,0 +1,8 @@
+aiohttp>=3.8
+boto3>=1.26
+python-dotenv>=1.0
+pydantic>=1.10
+dnspython>=2.3
+cachetools>=5.3
+pytest>=7.0
+pytest-asyncio>=0.21

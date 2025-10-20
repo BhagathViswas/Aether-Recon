@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aetherrecon"
+version = "0.1.0"
+description = "AetherRecon — high-performance cross-cloud attack surface mapper (read-only discovery)"
+authors = [{name="Your Name", email="you@example.com"}]
+dependencies = [
+  "aiohttp>=3.8",
+  "boto3>=1.26",
+  "python-dotenv>=1.0",
+  "pydantic>=1.10",
+  "dnspython>=2.3",
+  "cachetools>=5.3",
+  "pytest>=7.0",
+  "pytest-asyncio>=0.21",
+]
